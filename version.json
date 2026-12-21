@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apkUrl": "https://github.com/AliM0radi/Asateif_team_app/releases/download/1.0.2/Asateif_V1.0.2.apk",
   "changelog": "رفع مشکل عدم نمایش گزارش کار های ثبت شده از طریق نرم افزار موبایل در داشبورد CRM\n رفع مشکل صفحه سیاه Splash",
   "force": false
